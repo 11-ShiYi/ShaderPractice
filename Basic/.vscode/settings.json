@@ -1,0 +1,6 @@
+{
+  "webgl-glsl-editor.diagnostics": false,
+  "editor.tabSize": 4,
+  "python.defaultInterpreterPath": "C:\\Program Files\\Autodesk\\Maya2024\\bin\\mayapy.exe",
+  "python.analysis.extraPaths": [  "C:\\Program Files\\Autodesk\\Maya2024\\devkit\\other\\Python27\\pymel\\extras\\completion\\py" ],
+}
